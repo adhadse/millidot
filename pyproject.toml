@@ -1,0 +1,14 @@
+[project]
+name = "millidot"
+version = "0.1.0"
+description = "Real-time procedural retro dot-matrix animation engine"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.5.5",
+    "pillow>=13.0.0",
+    "pygame>=2.6.1",
+]
+
+[tool.uv]
+package = false
