@@ -11,9 +11,9 @@ It runs at 30 FPS at 1080p, 2K or 4K, vertical (9:16) or horizontal (16:9).
 
 **Autumn lakeside**: the 15-second `--weather autumn` loop. The last frame leads straight back into the first.
 
-<video src="examples/autumn.mp4" controls muted loop playsinline width="320"></video>
+[![Autumn lakeside loop](examples/autumn.gif)](examples/autumn.mp4)
 
-> Fallback link: [examples/autumn.mp4](examples/autumn.mp4)
+<sub>Plays inline and loops. Click it for the full-quality [mp4](examples/autumn.mp4).</sub>
 
 ```bash
 uv run retro_engine.py --res 1080p --headless --weather autumn --loop 15 --export examples/autumn.mp4
@@ -21,9 +21,9 @@ uv run retro_engine.py --res 1080p --headless --weather autumn --loop 15 --expor
 
 **Cherry blossoms**: a stock 16:9 clip beautified with the default dreamy grade, rendered horizontal.
 
-<video src="examples/cherry-blossom.mp4" controls muted loop playsinline width="480"></video>
+[![Cherry blossom beautified](examples/cherry-blossom.gif)](examples/cherry-blossom.mp4)
 
-> Fallback link: [examples/cherry-blossom.mp4](examples/cherry-blossom.mp4)
+<sub>Plays inline and loops. Click it for the full-quality [mp4](examples/cherry-blossom.mp4).</sub>
 
 ```bash
 uv run retro_engine.py --res 1080p --headless --no-hud --orientation horizontal \
